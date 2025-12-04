@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Marzetti Token × Marzetti – Official Artist Token</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Marzetti Token is Marzetti's community token, built for creative freedom, art ownership, and the Web3 creator economy." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    /* Simple glow animation for hero - white/grey theme */
+    @keyframes pulse-glow {
+      0%, 100% { box-shadow: 0 0 40px rgba(255,255,255,0.1); }
+      50% { box-shadow: 0 0 80px rgba(255,255,255,0.2); }
+    }
+    /* Subtle fade-in animation */
+    @keyframes fade-in {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-fade-in {
+      animation: fade-in 0.6s ease-out;
+    }
+    /* Scrolling banner animation */
+    @keyframes scroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    .animate-scroll {
+      animation: scroll 30s linear infinite;
+    }
+  </style>
+</head>
+<body class="bg-black text-white antialiased">
+  <!-- Top Bar -->
+  <header class="border-b border-gray-800 bg-black/80 backdrop-blur z-30 sticky top-0">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+      <a href="#top" class="flex items-center gap-2 group">
+        <div class="px-3 py-1.5 rounded-lg bg-white text-black flex items-center justify-center font-black text-xs sm:text-sm shadow-lg shadow-white/20 group-hover:shadow-white/40 transition-all group-hover:scale-105">
+          MARZ
+        </div>
+        <div>
+          <div class="font-semibold tracking-tight text-sm sm:text-base group-hover:text-white transition-colors">Marzetti</div>
+          <div class="text-[10px] text-gray-400 uppercase tracking-[0.2em]">Marzetti</div>
+        </div>
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-sm">
+        <a href="#about" class="hover:text-white transition text-gray-300">Artist</a>
+        <a href="#tokenomics" class="hover:text-white transition text-gray-300">Marzetti</a>
+        <a href="#roadmap" class="hover:text-white transition text-gray-300">Roadmap</a>
+        <a href="#links" class="hover:text-white transition text-gray-300">Connect</a>
+      </nav>
+      <a
+        href="https://pump.gala.com/buy-sell/marzetti"
+        target="_blank"
+        class="inline-flex items-center gap-2 rounded-full bg-white text-black px-4 py-1.5 text-xs sm:text-sm font-semibold shadow-lg shadow-white/20 hover:bg-gray-100 transition"
+      >
+        Buy $MARZ
+      </a>
+    </div>
+  </header>
+
+  <main id="top" class="max-w-6xl mx-auto px-4 pb-20 pt-10 space-y-20 sm:space-y-24">
+    <!-- HERO -->
+    <section class="grid md:grid-cols-2 gap-10 items-center animate-fade-in">
+      <div class="space-y-6">
+        <p class="text-xs font-semibold tracking-[0.35em] uppercase text-gray-400">
+          <span class="inline-flex items-center gap-1">LIVE</span> Marzetti • Artist Token
+        </p>
+        <h1 class="text-4xl sm:text-5xl font-black tracking-tight leading-tight">
+          <span class="text-white">
+            Marzetti Token:
+          </span>
+          <br />
+          <span class="text-gray-300">Creative Freedom, Owned</span>
+        </h1>
+        <p class="text-sm sm:text-base text-gray-400 max-w-xl">
+          An extension of creative spirit, a digital canvas where community becomes co-creators. In a world where algorithms bury independent voices, $MARZ represents freedom: the freedom to own a piece of the journey, to invest in art that's real and uncompromised.
+        </p>
+
+        <div class="flex flex-wrap gap-3">
+          <a
+            href="https://pump.gala.com/buy-sell/marzetti"
+            target="_blank"
+            class="inline-flex items-center gap-2 rounded-full bg-white text-black px-5 py-2 text-sm font-semibold shadow-lg shadow-white/20 hover:bg-gray-100 transition"
+          >
+            Buy $MARZ
+          </a>
+          <a
+            href="#tokenomics"
+            class="inline-flex items-center gap-2 rounded-full border border-gray-700 px-5 py-2 text-sm font-semibold hover:border-white hover:text-white transition text-gray-300"
+          >
+            How it works
+          </a>
+          <a
+            href="#links"
+            class="inline-flex items-center gap-2 rounded-full border border-gray-700 px-5 py-2 text-sm font-semibold hover:border-white hover:text-white transition text-gray-300"
+          >
+            Connect
+          </a>
+        </div>
+
+        <dl class="grid grid-cols-3 gap-4 text-xs sm:text-sm">
+          <div>
+            <dt class="text-gray-500">Artist</dt>
+            <dd class="font-semibold text-white">Marzetti</dd>
+          </div>
+          <div>
+            <dt class="text-gray-500">Ecosystem</dt>
+            <dd class="font-semibold text-white">GalaChain</dd>
+          </div>
+          <div>
+            <dt class="text-gray-500">Ticker</dt>
+            <dd class="font-semibold text-white">$MARZ</dd>
+          </div>
+        </dl>
+        <p class="text-xs text-gray-500 italic">Marzetti — Where artists are pioneers, not content machines.</p>
+      </div>
+
+      <!-- Hero Visual -->
+      <div class="flex justify-center">
+        <div class="relative">
+          <div class="flex flex-col items-center justify-center space-y-4">
+            <div class="relative">
+              <div class="text-7xl sm:text-8xl font-black text-white">
+                $MARZ
+              </div>
+              <div class="absolute inset-0 text-7xl sm:text-8xl font-black text-white/10 blur-xl">
+                $MARZ
+              </div>
+            </div>
+            <div class="bg-black/90 border border-gray-800 rounded-2xl px-4 py-2 text-xs shadow-xl backdrop-blur-sm">
+              <p class="text-[10px] uppercase tracking-[0.25em] text-white font-semibold mb-1">
+                CREATIVE FREEDOM
+              </p>
+              <p class="text-gray-300">Art over algorithms. Community over gatekeepers.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCROLLING BANNER -->
+    <section class="relative w-full -mx-4 sm:-mx-6 overflow-hidden border-y border-gray-800 py-3">
+      <div class="flex animate-scroll whitespace-nowrap text-xs sm:text-sm text-gray-500">
+        <span class="mx-4">◆Marzetti • DJ/Producer • Edmonton, AB • Wobble, House & Garage • Marzetti Token • Web3 Creator Economy◆</span>
+        <span class="mx-4">◆Marzetti • DJ/Producer • Edmonton, AB • Wobble, House & Garage • Marzetti Token • Web3 Creator Economy◆</span>
+        <span class="mx-4">◆Marzetti • DJ/Producer • Edmonton, AB • Wobble, House & Garage • Marzetti Token • Web3 Creator Economy◆</span>
+        <span class="mx-4">◆Marzetti • DJ/Producer • Edmonton, AB • Wobble, House & Garage • Marzetti Token • Web3 Creator Economy◆</span>
+        <span class="mx-4">◆Marzetti • DJ/Producer • Edmonton, AB • Wobble, House & Garage • Marzetti Token • Web3 Creator Economy◆</span>
+      </div>
+    </section>
+
+    <!-- ABOUT MARZETTI -->
+    <section id="about" class="grid md:grid-cols-[1.1fr,0.9fr] gap-10 items-start">
+      <div class="space-y-4">
+        <p class="text-xs font-semibold text-white uppercase tracking-[0.25em]">The Artist</p>
+        <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-white">Marzetti</h2>
+        <p class="text-sm sm:text-base text-gray-400">
+          A Wobble, House & Garage DJ/Producer from Edmonton, AB, Canada. Marzetti isn't just stepping into Web3 — he's bringing a vision of creative freedom where independent voices can thrive without compromising for sponsors or algorithms.
+        </p>
+        <div class="grid sm:grid-cols-2 gap-4 pt-4">
+          <div class="space-y-2">
+            <div class="flex items-center gap-2 text-sm">
+              <span class="text-lg">🎧</span>
+              <h3 class="font-semibold text-white">DJ/Producer</h3>
+            </div>
+            <p class="text-xs text-gray-500">
+              Wobble, House & Garage specialist. Releases on Beatport, Spotify, and SoundCloud.
+            </p>
+          </div>
+          <div class="space-y-2">
+            <div class="flex items-center gap-2 text-sm">
+              <span class="text-lg">🎨</span>
+              <h3 class="font-semibold text-white">Creative freedom</h3>
+            </div>
+            <p class="text-xs text-gray-500">
+              No more compromising visions for sponsors. $MARZ lets artists stay true to their edge.
+            </p>
+          </div>
+          <div class="space-y-2">
+            <div class="flex items-center gap-2 text-sm">
+              <span class="text-lg">🤝</span>
+              <h3 class="font-semibold text-white">Community co-creators</h3>
+            </div>
+            <p class="text-xs text-gray-500">
+              Token holders become active supporters, not just passive fans. Early access to drops, NFTs, and exclusive content.
+            </p>
+          </div>
+          <div class="space-y-2">
+            <div class="flex items-center gap-2 text-sm">
+              <span class="text-lg">💎</span>
+              <h3 class="font-semibold text-white">Art ownership</h3>
+            </div>
+            <p class="text-xs text-gray-500">
+              Invest in art that's real and uncompromised. Build something bigger than solo exhibitions or streaming playlists.
+            </p>
+          </div>
+        </div>
+        <div class="pt-4 flex items-center gap-3">
+          <div class="w-16 h-16 rounded-full border-2 border-white/20 bg-gray-900 flex items-center justify-center">
+            <span class="text-2xl font-black text-white">M</span>
+          </div>
+          <div>
+            <p class="text-xs text-gray-500 uppercase tracking-[0.2em]">Artist Profile</p>
+            <p class="text-sm font-semibold text-white">Marzetti</p>
+            <p class="text-xs text-gray-500">Edmonton, AB, Canada</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="space-y-3 border border-gray-800 rounded-3xl p-5 bg-gray-900/40 backdrop-blur-sm hover:border-white/20 transition-colors">
+        <h3 class="font-semibold text-sm text-white uppercase tracking-[0.25em] flex items-center gap-2">
+          <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+          </svg>
+          Quick Facts
+        </h3>
+        <dl class="space-y-2 text-sm">
+          <div class="flex justify-between gap-4">
+            <dt class="text-gray-500">Token Name</dt>
+            <dd class="font-semibold text-white">Marzetti (MARZ)</dd>
+          </div>
+          <div class="flex justify-between gap-4">
+            <dt class="text-gray-500">Total Supply</dt>
+            <dd class="font-semibold text-white">TBD</dd>
+          </div>
+          <div class="flex justify-between gap-4">
+            <dt class="text-gray-500">Supply Type</dt>
+            <dd class="font-semibold text-white">TBD</dd>
+          </div>
+          <div class="flex justify-between gap-4">
+            <dt class="text-gray-500">Blockchain</dt>
+            <dd class="font-semibold text-gray-300">
+              GalaChain
+            </dd>
+          </div>
+          <div class="flex justify-between gap-4">
+            <dt class="text-gray-500">Primary Utility</dt>
+            <dd class="font-semibold text-white">Early access, NFTs, exclusive content</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- THE CONCEPT -->
+    <section class="space-y-6">
+      <div>
+        <p class="text-xs font-semibold text-white uppercase tracking-[0.25em]">The Concept</p>
+        <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-white">What is Marzetti Token?</h2>
+        <p class="text-sm sm:text-base text-gray-400 max-w-2xl mt-2">
+          Marzetti Token isn't just another crypto play—it's an extension of creative spirit, a digital canvas where community becomes co-creators. In a world where algorithms bury independent voices and gatekeepers hoard the spotlight, $MARZ represents freedom.
+        </p>
+      </div>
+      <div class="grid md:grid-cols-2 gap-6">
+        <div class="border border-gray-800 rounded-2xl p-5 bg-gray-900/40 backdrop-blur-sm">
+          <h3 class="font-semibold text-white mb-3 flex items-center gap-2">
+            <span class="text-lg">💡</span>
+            The idea
+          </h3>
+          <ul class="space-y-2 text-sm text-gray-300">
+            <li class="flex items-start gap-2">
+              <span class="text-white mt-1">→</span>
+              <span>Freedom to own a piece of the creative journey, to invest in art that's real and uncompromised.</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="text-white mt-1">→</span>
+              <span>Build something bigger than solo exhibitions or streaming playlists.</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="text-white mt-1">→</span>
+              <span>Token sales and royalties directly support the work—studio upgrades, travel, collaborations.</span>
+            </li>
+          </ul>
+        </div>
+        <div class="border border-gray-800 rounded-2xl p-5 bg-gray-900/40 backdrop-blur-sm">
+          <h3 class="font-semibold text-white mb-3 flex items-center gap-2">
+            <span class="text-lg">🔥</span>
+            The vibe
+          </h3>
+          <ul class="space-y-2 text-sm text-gray-300 list-disc list-inside">
+            <li>Art over algorithms. Community over gatekeepers.</li>
+            <li>Holders become active supporters, not passive fans.</li>
+            <li>A token that exists because the art and its world deserved its own economy.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY IT MAKES SENSE -->
+    <section class="space-y-6">
+      <div>
+        <p class="text-xs font-semibold text-white uppercase tracking-[0.25em]">The Reason</p>
+        <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-white">Why it actually makes sense</h2>
+        <p class="text-sm sm:text-base text-gray-400 max-w-2xl mt-2">
+          Artist-driven tokens only work when the artist lives in the space. Marzetti has been building in the independent music scene—now $MARZ gives that movement a ticker and a community.
+        </p>
+      </div>
+      <div class="grid md:grid-cols-3 gap-4">
+        <div class="border border-gray-800 rounded-2xl p-5 bg-gray-900/40 backdrop-blur-sm">
+          <h3 class="font-semibold text-white mb-2 flex items-center gap-2">
+            <span class="text-lg">🎁</span>
+            Holder perks
+          </h3>
+          <ul class="list-disc list-inside text-sm text-gray-300 space-y-1">
+            <li>Early access to drops (limited-edition NFTs, unreleased tracks)</li>
+            <li>Virtual meetups and exclusive content</li>
+            <li>Builds loyalty and turns passive fans into active supporters</li>
+          </ul>
+        </div>
+        <div class="border border-gray-800 rounded-2xl p-5 bg-gray-900/40 backdrop-blur-sm">
+          <h3 class="font-semibold text-white mb-2 flex items-center gap-2">
+            <span class="text-lg">📈</span>
+            Organic growth
+          </h3>
+          <ul class="list-disc list-inside text-sm text-gray-300 space-y-1">
+            <li>Amplifies reach through word-of-mouth in crypto-art space</li>
+            <li>Helps avoid burnout of solo grinding</li>
+            <li>No more relying on volatile algorithms</li>
+          </ul>
+        </div>
+        <div class="border border-gray-800 rounded-2xl p-5 bg-gray-900/40 backdrop-blur-sm">
+          <h3 class="font-semibold text-white mb-2 flex items-center gap-2">
+            <span class="text-lg">💰</span>
+            Passive income
+          </h3>
+          <p class="text-sm text-gray-300">
+            As the token gains traction, it creates passive income streams (via staking rewards or liquidity pools), letting the artist focus on art over admin. Positions Marzetti in the web3 creator economy, where artists are pioneers, not just content machines.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TOKENOMICS -->
+    <section id="tokenomics" class="space-y-8">
+      <div class="flex flex-col sm:flex-row sm:items-end gap-3 justify-between">
+        <div>
+          <p class="text-xs font-semibold text-white uppercase tracking-[0.25em]">The Details</p>
+          <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-white">Fair Launch Tokenomics</h2>
+          <p class="text-sm sm:text-base text-gray-400 max-w-2xl mt-2">
+            Marzetti Token launches with a clear vision: support creative work, reward community, and build sustainable income streams. Details to be announced at launch.
+          </p>
+        </div>
+        <div class="flex flex-wrap gap-2">
+          <span class="inline-flex items-center rounded-full border border-gray-700 px-3 py-1 text-[11px] uppercase tracking-[0.18em] text-gray-300">
+            Fair Launch
+          </span>
+          <span class="inline-flex items-center rounded-full border border-gray-700 px-3 py-1 text-[11px] uppercase tracking-[0.18em] text-gray-300">
+            Community First
+          </span>
+        </div>
+      </div>
+
+      <!-- Token Details -->
+      <div class="grid sm:grid-cols-2 md:grid-cols-4 gap-4 border border-gray-800 rounded-2xl p-5 bg-gray-900/40 backdrop-blur-sm">
+        <div>
+          <dt class="text-xs text-gray-500 uppercase tracking-[0.25em] mb-1">Name</dt>
+          <dd class="font-semibold text-sm text-white">Marzetti</dd>
+        </div>
+        <div>
+          <dt class="text-xs text-gray-500 uppercase tracking-[0.25em] mb-1">Ticker</dt>
+          <dd class="font-semibold text-sm text-white">$MARZ</dd>
+        </div>
+        <div>
+          <dt class="text-xs text-gray-500 uppercase tracking-[0.25em] mb-1">Total Supply</dt>
+          <dd class="font-semibold text-sm text-white">TBD</dd>
+        </div>
+        <div>
+          <dt class="text-xs text-gray-500 uppercase tracking-[0.25em] mb-1">Supply Type</dt>
+          <dd class="font-semibold text-sm text-white">TBD</dd>
+        </div>
+      </div>
+
+      <!-- Utility Focus -->
+      <div class="grid sm:grid-cols-3 gap-4">
+        <div class="border border-gray-800 rounded-2xl p-4 bg-gray-900/40 backdrop-blur-sm hover:border-white/20 transition-colors">
+          <h3 class="text-xs font-semibold text-gray-400 uppercase tracking-[0.25em] mb-2">Direct Support</h3>
+          <p class="text-lg font-semibold text-white">Art First</p>
+          <p class="text-xs text-gray-500 mt-1">Token sales support studio upgrades, travel, and collaborations.</p>
+        </div>
+        <div class="border border-gray-800 rounded-2xl p-4 bg-gray-900/40 backdrop-blur-sm hover:border-white/20 transition-colors">
+          <h3 class="text-xs font-semibold text-gray-400 uppercase tracking-[0.25em] mb-2">Holder Benefits</h3>
+          <p class="text-lg font-semibold text-white">Early Access</p>
+          <p class="text-xs text-gray-500 mt-1">
+            NFTs, unreleased tracks, virtual meetups, and exclusive content.
+          </p>
+        </div>
+        <div class="border border-gray-800 rounded-2xl p-4 bg-gray-900/40 backdrop-blur-sm hover:border-white/20 transition-colors">
+          <h3 class="text-xs font-semibold text-gray-400 uppercase tracking-[0.25em] mb-2">Sustainable Growth</h3>
+          <p class="text-lg font-semibold text-white">Passive Income</p>
+          <p class="text-xs text-gray-500 mt-1">
+            Staking rewards and liquidity pools create sustainable income streams.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ROADMAP -->
+    <section id="roadmap" class="space-y-6">
+      <div>
+        <p class="text-xs font-semibold text-white uppercase tracking-[0.25em]">The Journey</p>
+        <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-white">Loose roadmap</h2>
+        <p class="text-sm sm:text-base text-gray-400 max-w-2xl mt-2">
+          No corporate decks. Just a vision of how Marzetti Token could evolve alongside the artist's work if the community runs with it.
+        </p>
+      </div>
+
+      <div class="space-y-4">
+        <!-- Phase 1 -->
+        <div class="border border-gray-800 rounded-2xl p-5 bg-gray-900/40 backdrop-blur-sm hover:border-white/20 transition-colors">
+          <div class="flex items-center gap-3 mb-3">
+            <span class="text-[11px] px-2 py-0.5 rounded-full bg-white text-black font-semibold">Phase 1</span>
+            <h3 class="font-semibold text-white">Token Launch & Community</h3>
+          </div>
+          <p class="text-sm text-gray-300">
+            Launch Marzetti Token with fair distribution. Build the community of co-creators and establish the foundation for creative freedom.
+          </p>
+        </div>
+
+        <!-- Phase 2 -->
+        <div class="border border-gray-800 rounded-2xl p-5 bg-gray-900/40 backdrop-blur-sm hover:border-white/20 transition-colors">
+          <div class="flex items-center gap-3 mb-3">
+            <span class="text-[11px] px-2 py-0.5 rounded-full bg-white text-black font-semibold">Phase 2</span>
+            <h3 class="font-semibold text-white">Exclusive Drops & Perks</h3>
+          </div>
+          <p class="text-sm text-gray-300">
+            Roll out early access to limited-edition NFTs, unreleased tracks, virtual meetups, and exclusive content for $MARZ holders.
+          </p>
+        </div>
+
+        <!-- Phase 3 -->
+        <div class="border border-gray-800 rounded-2xl p-5 bg-gray-900/40 backdrop-blur-sm hover:border-white/20 transition-colors">
+          <div class="flex items-center gap-3 mb-3">
+            <span class="text-[11px] px-2 py-0.5 rounded-full bg-white text-black font-semibold">Phase 3</span>
+            <h3 class="font-semibold text-white">Sustainable Economy</h3>
+          </div>
+          <p class="text-sm text-gray-300">
+            Implement staking rewards and liquidity pools. Create passive income streams that let the artist focus on art over admin. Position in the web3 creator economy.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA SECTION -->
+    <section class="border border-gray-800 rounded-2xl p-8 bg-gradient-to-br from-gray-900/60 to-black/40 text-center space-y-4">
+      <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-white">Ready to support creative freedom?</h2>
+      <p class="text-sm sm:text-base text-gray-400 max-w-2xl mx-auto">
+        Get in early on Marzetti Token. Join a community of co-creators building something bigger than algorithms.
+      </p>
+      <div class="flex flex-wrap justify-center gap-3">
+        <a
+          href="https://pump.gala.com/buy-sell/marzetti"
+          target="_blank"
+          class="inline-flex items-center gap-2 rounded-full bg-white text-black px-6 py-2 text-sm font-semibold shadow-lg shadow-white/20 hover:bg-gray-100 transition"
+        >
+          Buy $MARZ on Gala Pump
+        </a>
+        <a
+          href="#links"
+          class="inline-flex items-center gap-2 rounded-full border border-white/50 text-white px-6 py-2 text-sm font-semibold hover:bg-white/10 hover:border-white transition"
+        >
+          Connect
+        </a>
+      </div>
+    </section>
+
+    <!-- LINKS / SOCIALS -->
+    <section id="links" class="space-y-5">
+      <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-white">Connect</h2>
+      <p class="text-sm sm:text-base text-gray-400 max-w-2xl">
+        Follow Marzetti, listen to the music, and keep up with Marzetti Token announcements and exclusive drops.
+      </p>
+
+      <div class="grid sm:grid-cols-3 gap-4 text-sm">
+        <a
+          href="https://www.youtube.com/c/DJMarzetti"
+          target="_blank"
+          class="border border-gray-800 rounded-2xl p-4 bg-gray-900/40 hover:border-white/30 hover:bg-gray-900 transition flex flex-col justify-between backdrop-blur-sm group"
+        >
+          <div>
+            <h3 class="font-semibold text-white mb-1 flex items-center gap-2">
+              <svg class="w-5 h-5 text-gray-400 group-hover:text-white transition-colors" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+              </svg>
+              YouTube
+            </h3>
+            <p class="text-gray-400 text-xs">
+              Watch DJ sets, production tutorials, and behind-the-scenes content.
+            </p>
+          </div>
+          <span class="mt-3 text-[11px] text-white uppercase tracking-[0.2em]">
+            youtube.com/c/DJMarzetti
+          </span>
+        </a>
+
+        <a
+          href="https://www.facebook.com/marzetti"
+          target="_blank"
+          class="border border-gray-800 rounded-2xl p-4 bg-gray-900/40 hover:border-white/30 hover:bg-gray-900 transition flex flex-col justify-between backdrop-blur-sm group"
+        >
+          <div>
+            <h3 class="font-semibold text-white mb-1 flex items-center gap-2">
+              <svg class="w-5 h-5 text-gray-400 group-hover:text-white transition-colors" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+              </svg>
+              Facebook
+            </h3>
+            <p class="text-gray-400 text-xs">
+              Connect with Marzetti and stay updated on releases and events.
+            </p>
+          </div>
+          <span class="mt-3 text-[11px] text-white uppercase tracking-[0.2em]">
+            facebook.com/marzetti
+          </span>
+        </a>
+
+        <a
+          href="https://linktr.ee/marzetti"
+          target="_blank"
+          class="border border-gray-800 rounded-2xl p-4 bg-gray-900/40 hover:border-white/30 hover:bg-gray-900 transition flex flex-col justify-between backdrop-blur-sm group"
+        >
+          <div>
+            <h3 class="font-semibold text-white mb-1 flex items-center gap-2">
+              <svg class="w-5 h-5 text-gray-400 group-hover:text-white transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1" />
+              </svg>
+              Linktree
+            </h3>
+            <p class="text-gray-400 text-xs">
+              All links in one place: music, socials, bookings, and more.
+            </p>
+          </div>
+          <span class="mt-3 text-[11px] text-white uppercase tracking-[0.2em]">
+            linktr.ee/marzetti
+          </span>
+        </a>
+      </div>
+    </section>
+
+    <!-- LEGAL -->
+    <section class="space-y-3 text-[11px] border border-gray-800 rounded-2xl p-4 bg-gray-900/60">
+      <h2 class="font-semibold text-white uppercase tracking-[0.25em] text-xs">
+        Legal &amp; Compliance Notice
+      </h2>
+      <p class="text-gray-400">
+        Marzetti Token is designed as a <span class="font-semibold">utility token</span> intended for use within digital
+        art and creator ecosystems. It is not being positioned as a security or investment contract. No guarantees
+        are made regarding price, liquidity, or future appreciation.
+      </p>
+      <p class="text-gray-400">
+        Participants should independently assess all applicable legal, tax, and regulatory obligations in their
+        jurisdiction before acquiring or using Marzetti Token. Early-stage crypto assets can be highly volatile and may
+        carry a risk of partial or total loss.
+      </p>
+    </section>
+  </main>
+
+  <footer class="border-t border-gray-800 py-8 text-center space-y-4">
+    <div class="flex items-center justify-center gap-2 mb-4">
+      <div class="w-8 h-8 rounded-full border border-white/20 bg-gray-900 flex items-center justify-center">
+        <span class="text-xs font-black text-white">M</span>
+      </div>
+      <div class="text-left">
+        <p class="text-xs font-semibold text-white">Marzetti</p>
+        <p class="text-[10px] text-gray-500">Creative Freedom, Owned</p>
+      </div>
+    </div>
+    <p class="text-xs text-gray-400 max-w-2xl mx-auto px-4">
+      A token concept orbiting Marzetti's vision of creative freedom — built for people who actually care about art over algorithms.
+    </p>
+    <p class="text-[10px] text-gray-500 px-4">
+      This page is for creative and community purposes only. No promises, no financial advice, no guarantees.
+    </p>
+    <div class="flex flex-wrap justify-center gap-4 text-xs text-gray-400">
+      <a href="https://pump.gala.com/buy-sell/marzetti" target="_blank" class="hover:text-white transition">Buy $MARZ</a>
+      <a href="https://www.youtube.com/c/DJMarzetti" target="_blank" class="hover:text-white transition">YouTube</a>
+      <a href="https://www.facebook.com/marzetti" target="_blank" class="hover:text-white transition">Facebook</a>
+      <a href="https://linktr.ee/marzetti" target="_blank" class="hover:text-white transition">Linktree</a>
+    </div>
+    <p class="text-[10px] text-gray-500 mt-4">© <span id="year"></span> Marzetti. All rights reserved.</p>
+  </footer>
+
+  <script>
+    // Set current year in footer
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
+
